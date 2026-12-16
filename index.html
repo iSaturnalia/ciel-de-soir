@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>CIEL DE SOIR — Cristal</title>
+    <style>body{background:#352842;margin:0}.portrait-preview body{background:#121015;place-items:center;height:100dvh;display:grid}.portrait-preview iframe{aspect-ratio:9/16;border:0;width:min(100vw,56.25dvh)}</style>
+    <link rel="preload" as="image" href="./sky.webp" />
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-dvFTR18Q.js"></script>
+  </head>
+  <body>
+    <main>
+      <canvas
+        aria-label="Cristal by Ciel de Soir, suspended in the sunset clouds"
+      ></canvas>
+      <div class="shade"></div>
+      <header>
+        <button
+          class="edition"
+          id="menu"
+          aria-haspopup="dialog"
+          aria-label="Menu"
+        >
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle
+              cx="24"
+              cy="24"
+              r="16"
+              stroke="currentColor"
+              fill="none"
+              stroke-width=".7"
+            />
+            <path
+              fill="currentColor"
+              d="M24 0Q25 23 43 24Q25 25 24 48Q23 25 5 24Q23 23 24 0"
+            />
+            <path
+              stroke="currentColor"
+              stroke-width=".7"
+              d="M13 13L35 35M13 35L35 13"
+            /></svg
+          >Menu
+        </button>
+        <a class="brand" href="#home">CIEL DE SOIR</a>
+        <div class="tools">
+          <a href="#bag" aria-label="Shopping bag" id="bag"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.25"
+            >
+              <path d="M5 8H19L21 21H3ZM9 10V6A3 3 0 0 1 15 6V10" /></svg
+            ><sup></sup></a
+          ><button id="full" aria-label="Enter fullscreen">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.25"
+            >
+              <path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15" />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <section id="pages" hidden></section>
+      <button id="advance" aria-label="Next chapter">
+        <svg viewBox="0 0 24 24">
+          <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" />
+        </svg>
+      </button>
+      <h1>
+        <span>Beyond</span> <span><i>the</i> horizon</span>
+      </h1>
+      <p>A fragrance suspended between earth and sky.</p>
+      <section id="essence" aria-labelledby="essence-title" inert>
+        <h2 id="essence-title"><i>The</i> Essence</h2>
+        <div class="notes" role="group" aria-label="Fragrance notes">
+          <button aria-pressed="true" aria-controls="accord">
+            <svg viewBox="0 0 96 88" aria-hidden="true">
+              <path
+                d="M47 31C39 29 34 36 27 38C11 45 12 70 28 76Q32 82 40 79C57 79 72 56 60 41Q57 33 47 31ZM41 34Q47 37 52 34M46 34Q52 19 43 9M49 24Q64 6 85 10C74 17 70 36 49 24ZM49 24Q66 21 78 13M58 22L65 14M62 21L72 22M47 23C42 5 24 11 15 7Q28 29 47 23ZM47 23L24 12M37 18L32 13M31 16L26 17"
+              />
+              <path
+                d="M26 44Q14 61 29 72M23 56Q22 64 30 69M52 68L54 64M51 71L57 62M55 69L59 61M43 74L45 73M38 40L39 39M31 46L32 45M28 52L29 51M52 43L53 44M27 58L27 59"
+              />
+            </svg>
+            <small>Top note</small><strong>Bergamot</strong>
+          </button>
+          <button aria-pressed="false" aria-controls="accord">
+            <svg viewBox="0 0 96 88" aria-hidden="true">
+              <path
+                d="M47 44C18 27 44 24 37 13C42 15 45 2 53 9C67 5 68 21 61 30L50 44M47 42C46 28 41 26 47 16M50 41Q59 23 54 13M52 40L61 21M42 67Q48 76 41 84M49 65Q51 76 45 85M46 80Q56 62 76 56Q60 67 49 83"
+              />
+              <path
+                d="M44 43C27 26 13 34 8 45Q14 43 18 51C21 58 34 44 45 46M43 44Q25 37 16 43M51 44C64 26 85 31 88 46Q81 42 79 49C73 58 63 45 52 46M54 43Q71 36 81 42M48 43C44 34 26 34 22 17Q12 22 22 34M59 35Q74 27 73 18Q82 22 76 33"
+              />
+              <path
+                d="M48 43C38 45 21 58 32 64Q34 70 43 66Q51 73 59 65C74 59 58 43 48 43ZM48 46Q45 57 35 60M45 47L35 55M48 47L46 61M50 46Q53 57 61 58M51 51L54 62"
+              />
+            </svg>
+            <small>Heart note</small><strong>Iris</strong>
+          </button>
+          <button aria-pressed="false" aria-controls="accord">
+            <svg viewBox="0 0 96 88" aria-hidden="true">
+              <path
+                d="M20 81Q40 51 71 14M27 71Q44 38 23 22Q18 49 31 60M30 60L25 32M37 58Q54 41 80 54Q61 71 37 58ZM38 58L73 54M45 47Q31 22 45 7Q55 21 45 47ZM45 43L44 16M54 35Q64 19 89 26Q71 39 54 35ZM54 35L80 27M56 32Q53 11 77 5Q75 25 56 32ZM58 28L71 12"
+              />
+              <path
+                d="M27 71Q48 61 63 79Q42 84 27 71ZM28 71L55 77M23 76Q25 60 7 47Q5 68 23 76ZM21 72L11 55M54 56L64 58M46 56L56 52M28 45L30 40M44 29L41 22M62 33L69 28"
+              />
+            </svg>
+            <small>Base note</small><strong>Sandalwood</strong>
+          </button>
+        </div>
+        <div id="accord" aria-live="polite" aria-atomic="true">
+          A bright flash of citrus, with the slight bitterness of fresh peel.
+        </div>
+      </section>
+      <h2 id="afterglow">CRISTAL</h2>
+      <footer><span>Eau de parfum</span><span>75 ml</span></footer>
+      <button id="travel">
+        <span>Scroll to reveal</span
+        ><svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+          <circle opacity=".48" cx="24" cy="24" r="23" />
+          <circle
+            class="progress"
+            cx="24"
+            cy="24"
+            r="23"
+            pathLength="1"
+            stroke-dasharray="1"
+            stroke-dashoffset="1"
+            transform="rotate(-90 24 24)"
+          />
+          <path class="arrow" d="M24 15V33M17 26L24 33L31 26" />
+          <path class="resume" d="M19 15L33 24L19 33Z" />
+          <path class="pause" d="M21 16v16M27 16v16" />
+          <path class="replay" d="M16 21a9 9 0 1 1 0 7M16 15v6h6" />
+        </svg>
+      </button>
+    </main>
+    <dialog id="nav" data-lenis-prevent>
+      <button id="close" aria-label="Close menu">×</button>
+      <div class="brand">CIEL DE SOIR</div>
+      <nav aria-label="Main"></nav>
+    </dialog>
+    <div id="curtain" aria-hidden="true">
+      <div></div>
+      <div></div>
+    </div>
+    <div id="loader" role="status">
+      <div class="brand">CIEL DE SOIR</div>
+      <div class="track"><div></div></div>
+    </div>
+  </body>
+</html>
