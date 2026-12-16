@@ -10,13 +10,14 @@
     <style>body{background:#352842;margin:0}.portrait-preview body{background:#121015;place-items:center;height:100dvh;display:grid}.portrait-preview iframe{aspect-ratio:9/16;border:0;width:min(100vw,56.25dvh)}</style>
     <link rel="preload" as="image" href="./sky.webp" />
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-B_xZOSts.js"></script>
+    <script type="module" crossorigin src="./assets/index-Bu6w7A7k.js"></script>
   </head>
   <body>
     <main>
       <canvas
         aria-label="Cristal by Ciel de Soir, suspended in the sunset clouds"
       ></canvas>
+      <canvas id="curtain" aria-hidden="true"></canvas>
       <div class="shade"></div>
       <header>
         <button
@@ -123,6 +124,9 @@
         </div>
       </section>
       <h2 id="afterglow">CRISTAL</h2>
+      <button id="spray" aria-label="Spray Cristal">
+        <span aria-hidden="true">✧</span> <b>Tap to spray</b>
+      </button>
       <footer><span>Eau de parfum</span><span>75 ml</span></footer>
       <button id="travel">
         <span>Scroll to reveal</span
@@ -150,10 +154,6 @@
       <div class="brand">CIEL DE SOIR</div>
       <nav aria-label="Main"></nav>
     </dialog>
-    <div id="curtain" aria-hidden="true">
-      <div></div>
-      <div></div>
-    </div>
     <div id="loader" role="status">
       <div class="brand">CIEL DE SOIR</div>
       <div class="track"><div></div></div>
